@@ -1,0 +1,8 @@
+>toy_alpha Synthetic canonical DNA
+ATGC
+GGCC
+>toy_beta Synthetic sequence with ambiguity
+ACGN
+>toy_gamma Synthetic deliberately invalid sequence
+ATGX
+>toy_delta Synthetic empty record
