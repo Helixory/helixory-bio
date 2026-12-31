@@ -4,6 +4,13 @@
 
 Helixory Bio is an early-stage, dependency-free Python library and command-line toolkit from [Helixory](https://github.com/Helixory). It introduces biological sequence analysis using clear operations that can be combined into reproducible workflows.
 
+## Learn and contribute
+
+- [Beginner tutorial](docs/first-steps.md) — one command or concept at a time, with expected results and practice.
+- [API and CLI reference](docs/reference.md) — inputs, outputs, error handling and report fields.
+- [Contributing](CONTRIBUTING.md) — make a focused change and run the tests.
+- [MIT license](LICENSE).
+
 ## Quick start
 
 Requires Python 3.10 or newer. Install from the repository checkout (the package is not yet published on PyPI):
@@ -76,7 +83,7 @@ helixory-bio transcribe ATGC
 helixory-bio stats AUGCNN --molecule rna --allow-ambiguous
 ```
 
-The `stats` command returns JSON, for example:
+The command `helixory-bio stats ATGC` returns JSON:
 
 ```json
 {
@@ -106,7 +113,7 @@ The input deliberately contains invalid and empty sequences, so this command cre
 | toy_gamma | 4 | — | — | — | fail |
 | toy_delta | 0 | — | — | — | fail |
 
-The CSV includes the record number and reason for review/failure. Every record remains in input order, including duplicate IDs. Cells that could be interpreted as spreadsheet formulas are apostrophe-prefixed for safer CSV opening; raw IDs remain unchanged in the Python API. Use an empty output path, or omit `-o` to write CSV to stdout. Existing files are not overwritten; malformed FASTA structure is rejected before writing a report.
+The CSV includes the record number and reason for review/failure. Every record remains in input order, including duplicate IDs. Cells that could be interpreted as spreadsheet formulas are apostrophe-prefixed for safer CSV opening; raw IDs remain unchanged in the Python API. Use a new, nonexistent output file path, or omit `-o` to write CSV to stdout. Existing files are not overwritten; malformed FASTA structure is rejected before writing a report.
 
 | Exit code | Meaning |
 | --- | --- |
@@ -131,7 +138,7 @@ print(total, failed)  # 4 2
 
 ## Development
 
-The library has no third-party runtime dependencies. Install locally and run the standard-library test suite:
+The library has no third-party runtime dependencies. Install locally and run the standard-library test suite. The [GitHub Actions workflow](.github/workflows/ci.yml) also runs tests on Python 3.10, 3.12 and 3.13.
 
 ```bash
 python -m pip install -e .
