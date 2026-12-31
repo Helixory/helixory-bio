@@ -1,0 +1,18 @@
+>syn_high_gc Synthetic GC-rich DNA fragment (educational example)
+GCGCGCAT
+GGCCGGCC
+>syn_at_rich Synthetic AT-rich DNA fragment (educational example)
+ATATATTA
+AAATTTAA
+>syn_balanced Synthetic balanced 50% GC DNA fragment
+ACGTACGT
+TGCATGCA
+>syn_iupac_review Synthetic fragment with IUPAC ambiguity codes (R, Y, N)
+ATGCRYSN
+>syn_all_ambiguous Synthetic all-N fragment (undefined GC%)
+NNNNNN
+>syn_rna_trap Synthetic sequence containing U (fails DNA mode)
+AUGCGCA
+>syn_invalid_char Synthetic sequence with unsupported symbol X
+ATGXCG
+>syn_empty Synthetic empty record

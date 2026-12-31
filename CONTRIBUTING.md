@@ -10,7 +10,8 @@ format, discuss the change before writing code.
 
 ## 1. Prepare a local checkout
 
-Fork this repository on GitHub, then clone your fork (replace YOUR-USERNAME):
+Fork this repository on GitHub, then clone your fork (replace YOUR-USERNAME).
+New to forks and remotes? See the [Helixory Academy Git remotes & collaboration lesson](https://helixory.vercel.app/#courses/git/remotes-collaboration).
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/helixory-bio.git
