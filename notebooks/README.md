@@ -36,6 +36,39 @@ jupyter lab notebooks/
 
 If you prefer VS Code, open either `.ipynb` file and select your `.venv` Python kernel.
 
+## Troubleshooting
+
+### Jupyter cannot import `helixory_bio`
+
+Jupyter may be using a different Python environment from the one where you installed the package. In the repository root, install an IPython kernel into the project's virtual environment:
+
+```powershell
+.venv\Scripts\python.exe -m pip install ipykernel
+.venv\Scripts\python.exe -m ipykernel install --user --name helixory-bio --display-name "Python (helixory-bio)"
+```
+
+In Jupyter, select **Python (helixory-bio)** from the kernel picker, then restart the kernel. The `ipykernel` package is only needed for this optional Jupyter setup.
+
+### Windows PowerShell cannot find `helixory-bio`
+
+If the console command is not on `PATH`, use the environment's Python to run the module instead:
+
+```powershell
+.venv\Scripts\python.exe -m helixory_bio --version
+```
+
+If you are using a different environment, substitute its Python executable. See [Activate the environment](../docs/first-steps.md#2-activate-the-environment) for the setup steps.
+
+### Older Windows terminals display garbled characters
+
+For a UTF-8 console session, try running `chcp 65001` in Command Prompt before starting Python. In PowerShell, you can also set Python's standard-stream encoding for the current session:
+
+```powershell
+$env:PYTHONIOENCODING = "utf-8"
+```
+
+These settings affect console text encoding; they do not change the encoding of input files.
+
 ## Scientific & educational caveats
 
 - Sequence checks in `helixory-bio` are **basic alphabet and emptiness checks**. They do **not** evaluate FASTQ/Phred read quality, detect contamination, identify organisms, annotate genes, or support clinical interpretation.
