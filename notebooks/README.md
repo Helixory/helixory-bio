@@ -12,6 +12,10 @@ These notebooks complement the free lessons at [Helixory Academy](https://helixo
 | --- | --- | --- | --- |
 | [`01_dna_rna_sequence_foundations.ipynb`](01_dna_rna_sequence_foundations.ipynb) | Validation, normalization, nucleotide counts, canonical-base GC%, reverse complement, coding-strand transcription, IUPAC ambiguity | [DNA Strings (`python/dna-strings`)](https://helixory.vercel.app/#courses/python/dna-strings) · [GC Functions (`python/gc-functions`)](https://helixory.vercel.app/#courses/python/gc-functions) | Jupyter only |
 | [`02_fasta_qc_and_reporting.ipynb`](02_fasta_qc_and_reporting.ipynb) | FASTA format anatomy, streaming with `iter_fasta`, `qc_records`, safe CSV export with `write_qc_csv`, CLI exit codes (`0`, `1`, `2`), optional GC% chart | [Sequence Records (`bioinfo/sequence-records`)](https://helixory.vercel.app/#courses/bioinfo/sequence-records) · [Pipes & Filters (`linux/pipes-filters`)](https://helixory.vercel.app/#courses/linux/pipes-filters) | Jupyter; `matplotlib` optional for bonus chart |
+| [`03_kmer_composition_and_motifs.ipynb`](03_kmer_composition_and_motifs.ipynb) | Sliding-window k-mers, ambiguous-base denominators, illustrative CpG O/E ratio, both-strand motif scanning | [Base Counting (`python/base-counting`)](https://helixory.vercel.app/#courses/python/base-counting) | Jupyter; `matplotlib` optional for bonus chart |
+| [`04_six_frame_translation_and_orfs.ipynb`](04_six_frame_translation_and_orfs.ipynb) | Standard genetic code (NCBI Table 1), all 6 reading frames, simple `ATG`-to-stop ORFs, frameshifts | [Sequence Records (`bioinfo/sequence-records`)](https://helixory.vercel.app/#courses/bioinfo/sequence-records) | Jupyter only |
+
+Ready for alignment, BLAST audits, GFF3/BED coordinates, and leak-free ML? Continue with Notebooks **05–08** in [`Helixory/bioinformatics-notebooks`](https://github.com/Helixory/bioinformatics-notebooks).
 
 New to Git forks, remotes, or pull requests? Pair [`CONTRIBUTING.md`](../CONTRIBUTING.md) with [Git Remotes & Collaboration (`git/remotes-collaboration`)](https://helixory.vercel.app/#courses/git/remotes-collaboration).
 
