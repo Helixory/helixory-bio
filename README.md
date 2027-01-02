@@ -7,7 +7,9 @@ Helixory Bio is an early-stage, dependency-free Python library and command-line 
 ## Learn and contribute
 
 - [Beginner tutorial](docs/first-steps.md) — one command or concept at a time, with expected results and practice.
+- [Practice notebooks](notebooks/README.md) — interactive Jupyter notebooks using original synthetic examples (optional Jupyter dependency).
 - [API and CLI reference](docs/reference.md) — inputs, outputs, error handling and report fields.
+- [Helixory Academy](https://helixory.vercel.app/#courses) — companion lessons in Python ([DNA strings](https://helixory.vercel.app/#courses/python/dna-strings), [GC functions](https://helixory.vercel.app/#courses/python/gc-functions)), [sequence records](https://helixory.vercel.app/#courses/bioinfo/sequence-records), [Linux pipes & filters](https://helixory.vercel.app/#courses/linux/pipes-filters), and [Git remotes & collaboration](https://helixory.vercel.app/#courses/git/remotes-collaboration).
 - [Contributing](CONTRIBUTING.md) — make a focused change and run the tests.
 - [MIT license](LICENSE).
 
